@@ -11,6 +11,7 @@ Aqui ficam as páginas públicas que as lojas e o AdMob pedem para cada jogo e a
 | Ridge Hop | Android, iPhone, iPad e Mac | [ridgehop/privacy.html](https://felipesantolim.github.io/ridgehop/privacy.html) |
 | Neon Brawl | Android e iPhone | [neonbrawl/privacy.html](https://felipesantolim.github.io/neonbrawl/privacy.html) |
 | Void Raiders | iPhone e Android | [voidraiders/privacy.html](https://felipesantolim.github.io/voidraiders/privacy.html) |
+| Slice Breaker | iPhone | [slicebreaker/privacy.html](https://felipesantolim.github.io/slicebreaker/privacy.html) |
 
 ## Estrutura
 
@@ -20,6 +21,7 @@ app-ads.txt             vendedores autorizados de anúncios (AdMob), vale para t
 ridgehop/privacy.html   política de privacidade do Ridge Hop
 neonbrawl/privacy.html  política de privacidade do Neon Brawl
 voidraiders/privacy.html política de privacidade do Void Raiders
+slicebreaker/privacy.html política de privacidade do Slice Breaker
 ```
 
 ## Como adicionar um jogo novo

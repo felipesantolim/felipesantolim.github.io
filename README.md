@@ -1,6 +1,6 @@
 # felipesantolim.github.io
 
-Site de **Felipe Santolim** (Santolim Games), publicado pelo GitHub Pages em https://felipesantolim.github.io.
+Portfólio pessoal de **Felipe Santolim**, publicado pelo GitHub Pages em https://felipesantolim.github.io.
 
 A página inicial é o portfólio de jogos e apps. Aqui também ficam as páginas públicas que as lojas e o AdMob pedem para cada jogo e app: políticas de privacidade (em português e inglês) e o arquivo `app-ads.txt`.
 
@@ -17,7 +17,9 @@ A página inicial é o portfólio de jogos e apps. Aqui também ficam as página
 ## Estrutura
 
 ```
-index.html              portfólio: jogos, apps, sobre e contato
+index.html              portfólio em português
+en/index.html           portfólio em inglês (mude os textos nos dois)
+style.css               estilo das duas páginas
 img/                    ícones e telas usados no portfólio
 app-ads.txt             vendedores autorizados de anúncios (AdMob), vale para todos os apps
 ridgehop/privacy.html   política de privacidade do Ridge Hop

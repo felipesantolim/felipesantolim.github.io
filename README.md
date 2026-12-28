@@ -2,7 +2,7 @@
 
 Site de **Felipe Santolim** (Santolim Games), publicado pelo GitHub Pages em https://felipesantolim.github.io.
 
-Aqui ficam as páginas públicas que as lojas e o AdMob pedem para cada jogo e app: políticas de privacidade (em português e inglês) e o arquivo `app-ads.txt`.
+A página inicial é o portfólio de jogos e apps. Aqui também ficam as páginas públicas que as lojas e o AdMob pedem para cada jogo e app: políticas de privacidade (em português e inglês) e o arquivo `app-ads.txt`.
 
 ## Jogos e apps
 
@@ -17,7 +17,8 @@ Aqui ficam as páginas públicas que as lojas e o AdMob pedem para cada jogo e a
 ## Estrutura
 
 ```
-index.html              página inicial com a lista de jogos
+index.html              portfólio: jogos, apps, sobre e contato
+img/                    ícones e telas usados no portfólio
 app-ads.txt             vendedores autorizados de anúncios (AdMob), vale para todos os apps
 ridgehop/privacy.html   política de privacidade do Ridge Hop
 neonbrawl/privacy.html  política de privacidade do Neon Brawl
@@ -30,7 +31,7 @@ grimgate/privacy.html   política de privacidade do Grimgate
 
 1. Crie uma pasta com o nome do jogo em minúsculas, sem espaços (ex.: `meujogo/`).
 2. Copie uma `privacy.html` existente para a pasta e ajuste nome, data de vigência, dados salvos, anúncios, compras e serviços usados (PT e EN).
-3. Adicione o jogo no `index.html` (título, descrição curta e link da política).
+3. Adicione o jogo no `index.html`: um painel na lista `.select`, uma seção `.game` com as telas em `img/` e o link da política no rodapé.
 4. Use o endereço `https://felipesantolim.github.io/<pasta>/privacy.html` na App Store Connect, no Google Play Console e no AdMob (Privacidade e mensagens).
 5. Atualize a tabela deste README.
 

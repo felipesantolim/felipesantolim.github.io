@@ -12,6 +12,7 @@ Aqui ficam as páginas públicas que as lojas e o AdMob pedem para cada jogo e a
 | Neon Brawl | Android e iPhone | [neonbrawl/privacy.html](https://felipesantolim.github.io/neonbrawl/privacy.html) |
 | Void Raiders | iPhone e Android | [voidraiders/privacy.html](https://felipesantolim.github.io/voidraiders/privacy.html) |
 | Slice Breaker | iPhone | [slicebreaker/privacy.html](https://felipesantolim.github.io/slicebreaker/privacy.html) |
+| Grimgate: Tower Defense | iPhone e iPad | [grimgate/privacy.html](https://felipesantolim.github.io/grimgate/privacy.html) |
 
 ## Estrutura
 
@@ -22,6 +23,7 @@ ridgehop/privacy.html   política de privacidade do Ridge Hop
 neonbrawl/privacy.html  política de privacidade do Neon Brawl
 voidraiders/privacy.html política de privacidade do Void Raiders
 slicebreaker/privacy.html política de privacidade do Slice Breaker
+grimgate/privacy.html   política de privacidade do Grimgate
 ```
 
 ## Como adicionar um jogo novo

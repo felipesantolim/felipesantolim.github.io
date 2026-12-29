@@ -14,6 +14,7 @@ A página inicial é o portfólio de jogos e apps. Aqui também ficam as página
 | Slice Breaker | iPhone | [slicebreaker/privacy.html](https://felipesantolim.github.io/slicebreaker/privacy.html) |
 | Gladiator Match: Puzzle RPG | iPhone e iPad | [gladiatormatch/privacy.html](https://felipesantolim.github.io/gladiatormatch/privacy.html) |
 | Grimgate: Tower Defense | iPhone e iPad | [grimgate/privacy.html](https://felipesantolim.github.io/grimgate/privacy.html) |
+| Snoot Loot: Sort Puzzle | iPhone e iPad | [snootloot/privacy.html](https://felipesantolim.github.io/snootloot/privacy.html) |
 
 ## Estrutura
 
@@ -29,6 +30,7 @@ voidraiders/privacy.html política de privacidade do Void Raiders
 slicebreaker/privacy.html política de privacidade do Slice Breaker
 gladiatormatch/privacy.html política de privacidade do Gladiator Match
 grimgate/privacy.html   política de privacidade do Grimgate
+snootloot/privacy.html  política de privacidade do Snoot Loot
 ```
 
 ## Como adicionar um jogo novo

@@ -57,6 +57,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 #neon-brawl{--bg:#21113f;--fg:#f6ecff;--ac:#ff5fd0;--on:#21113f}
 #void-raiders{--bg:#071226;--fg:#e8f0ff;--ac:#ffc53d;--on:#071226}
 #slice-breaker{--bg:#6e2c22;--fg:#fff3e6;--ac:#ffb13b;--on:#4a1a12}
+#gladiator-match{--bg:#f2cf8c;--fg:#3a1c10;--ac:#a3211a;--on:#fff}
 #grimgate{--bg:#55306f;--fg:#fdf1ff;--ac:#ffb648;--on:#3b1d52}
 
 .apps{background:#fff;color:#10163f;padding:clamp(48px,7vw,104px) var(--pad)}

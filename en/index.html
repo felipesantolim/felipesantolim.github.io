@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Figtree:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=2">
 </head>
 <body>
 <header>
@@ -46,55 +46,28 @@
    <ul class="facts"><li>3 characters, swapped mid-firefight</li><li>Shoot in any direction and earn new weapons</li><li>iOS first, Steam later</li></ul>
   </div>
  </div>
- <video class="reel" src="/img/skydebt.mp4" poster="/img/skydebt.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Skydebt gameplay: a firefight in the sewer, with toxic liquid and a climb up the shaft"></video>
  <div class="evo">
-  <div><h3>How it has evolved</h3><p>Each stage shows the game as it ran at that point, from the first playable build to the complete opening section. Game text is in Portuguese for now.</p></div>
-  <button class="toggle" type="button" data-pause="Pause videos" data-play="Play videos" hidden>Pause videos</button>
+  <h3>How it has evolved</h3>
+  <p>Pick a stage to see the game as it was at that point. Game text is in Portuguese for now.</p>
  </div>
- <ol class="steps" tabindex="0" aria-label="Skydebt development stages">
-  <li>
-   <video src="/img/skydebt-1.mp4" poster="/img/skydebt-1.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Stage 1: Movement and guns"></video>
-   <span>Stage 1</span>
-   <h4>Movement and guns</h4>
-   <p>Run, jump, dodge and shoot in any direction, still at standing targets.</p>
-  </li>
-  <li>
-   <video src="/img/skydebt-2.mp4" poster="/img/skydebt-2.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Stage 2: Combat"></video>
-   <span>Stage 2</span>
-   <h4>Combat</h4>
-   <p>Waves of enemies, with explosions, lights and bodies that react to every hit.</p>
-  </li>
-  <li>
-   <video src="/img/skydebt-3.mp4" poster="/img/skydebt-3.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Stage 3: Interface"></video>
-   <span>Stage 3</span>
-   <h4>Interface</h4>
-   <p>Health, bullet-by-bullet ammo, weapon swapping and touch controls.</p>
-  </li>
-  <li>
-   <video src="/img/skydebt-4.mp4" poster="/img/skydebt-4.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Stage 4: Story"></video>
-   <span>Stage 4</span>
-   <h4>Story</h4>
-   <p>Dialogue with portraits and voices. The Creditor shows up to collect the first payment.</p>
-  </li>
-  <li>
-   <video src="/img/skydebt-5.mp4" poster="/img/skydebt-5.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Stage 5: A living sewer"></video>
-   <span>Stage 5</span>
-   <h4>A living sewer</h4>
-   <p>Liquids, a tutorial, save points and weapons earned along the way.</p>
-  </li>
-  <li>
-   <video src="/img/skydebt-6.mp4" poster="/img/skydebt-6.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Stage 6: Rebuilt scenery"></video>
-   <span>Stage 6</span>
-   <h4>Rebuilt scenery</h4>
-   <p>A street with storefronts and signs, tiled walls and water running through channels.</p>
-  </li>
-  <li class="now">
-   <video src="/img/skydebt-7.mp4" poster="/img/skydebt-7.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Stage 7: Menu and polish"></video>
-   <span>Now</span>
-   <h4>Menu and polish</h4>
-   <p>Main menu, a title sequence and reworked wall climbing.</p>
-  </li>
- </ol>
+ <div class="theater">
+  <div class="player">
+   <video src="/img/skydebt-7.mp4" poster="/img/skydebt-7.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Skydebt video"></video>
+   <div class="caption">
+    <div><span class="when">Now</span> <strong>Current build</strong><p>Main menu, a title sequence, reworked wall climbing and the complete opening section.</p></div>
+    <button class="toggle" type="button" data-pause="Pause" data-play="Play" hidden>Pause</button>
+   </div>
+  </div>
+  <ol class="stages" aria-label="Skydebt development stages">
+   <li><a href="/img/skydebt-1.mp4" data-text="Run, jump, dodge and shoot in any direction, still at standing targets."><img src="/img/skydebt-1.jpg" width="640" height="360" loading="lazy" alt=""><span class="when">Stage 1</span><span class="name">Movement and guns</span></a></li>
+   <li><a href="/img/skydebt-2.mp4" data-text="Waves of enemies, with explosions, lights and bodies that react to every hit."><img src="/img/skydebt-2.jpg" width="640" height="360" loading="lazy" alt=""><span class="when">Stage 2</span><span class="name">Combat</span></a></li>
+   <li><a href="/img/skydebt-3.mp4" data-text="Health, bullet-by-bullet ammo, weapon swapping and touch controls."><img src="/img/skydebt-3.jpg" width="640" height="360" loading="lazy" alt=""><span class="when">Stage 3</span><span class="name">Interface</span></a></li>
+   <li><a href="/img/skydebt-4.mp4" data-text="Dialogue with portraits and voices. The Creditor shows up to collect the first payment."><img src="/img/skydebt-4.jpg" width="640" height="360" loading="lazy" alt=""><span class="when">Stage 4</span><span class="name">Story</span></a></li>
+   <li><a href="/img/skydebt-5.mp4" data-text="Liquids, a tutorial, save points and weapons earned along the way."><img src="/img/skydebt-5.jpg" width="640" height="360" loading="lazy" alt=""><span class="when">Stage 5</span><span class="name">A living sewer</span></a></li>
+   <li><a href="/img/skydebt-6.mp4" data-text="A street with storefronts and signs, tiled walls and water running through channels."><img src="/img/skydebt-6.jpg" width="640" height="360" loading="lazy" alt=""><span class="when">Stage 6</span><span class="name">Rebuilt scenery</span></a></li>
+   <li><a href="/img/skydebt-7.mp4" data-text="Main menu, a title sequence, reworked wall climbing and the complete opening section." aria-current="true"><img src="/img/skydebt-7.jpg" width="640" height="360" loading="lazy" alt=""><span class="when">Now</span><span class="name">Current build</span></a></li>
+  </ol>
+ </div>
 </div></section>
 
 <ul class="select" id="games" aria-label="Games">
@@ -239,44 +212,75 @@
  <a href="/ridgehop/privacy.html">Ridge Hop</a><a href="/neonbrawl/privacy.html">Neon Brawl</a><a href="/voidraiders/privacy.html">Void Raiders</a><a href="/slicebreaker/privacy.html">Slice Breaker</a><a href="/gladiatormatch/privacy.html">Gladiator Match</a><a href="/grimgate/privacy.html">Grimgate</a><a href="/snootloot/privacy.html">Snoot Loot</a>
 </div></footer>
 <script>
-// Vídeos do Skydebt: rodam sem som só enquanto aparecem na tela. Quem pediu menos movimento vê a capa e os controles.
+// Skydebt: um player só. As miniaturas trocam o vídeo; sem escolha, as etapas passam sozinhas, uma depois da outra.
 (function () {
   var section = document.getElementById('skydebt');
+  var video = section.querySelector('video');
+  var caption = section.querySelector('.caption');
   var button = section.querySelector('.toggle');
-  var videos = Array.prototype.slice.call(section.querySelectorAll('video'));
-  var isPaused = false;
+  var stages = Array.prototype.slice.call(section.querySelectorAll('.stages a'));
+  var isCalm = matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window);
+  var current = stages.length - 1;
+  var isPaused = isCalm;
+  var isOnScreen = false;
 
-  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  function update() {
+    if (isPaused || !isOnScreen) {
+      video.pause();
+      return;
+    }
+
+    var playing = video.play();
+    if (playing) { playing.catch(function () {}); }
+  }
+
+  function show(index) {
+    current = index;
+    var stage = stages[index];
+
+    stages.forEach(function (other) { other.removeAttribute('aria-current'); });
+    stage.setAttribute('aria-current', 'true');
+    caption.querySelector('.when').textContent = stage.querySelector('.when').textContent;
+    caption.querySelector('strong').textContent = stage.querySelector('.name').textContent;
+    caption.querySelector('p').textContent = stage.dataset.text;
+    video.poster = stage.querySelector('img').src;
+    video.src = stage.href;
+
+    // Só a faixa das miniaturas anda, nunca a página.
+    var strip = stage.closest('ol');
+    strip.scrollTo({ left: stage.offsetLeft - 20, behavior: isCalm ? 'auto' : 'smooth' });
+    update();
+  }
+
+  stages.forEach(function (stage, index) {
+    stage.addEventListener('click', function (event) {
+      event.preventDefault();
+      video.loop = true;
+      isPaused = isCalm;
+      button.textContent = button.dataset.pause;
+      show(index);
+    });
+  });
+
+  video.addEventListener('ended', function () { show((current + 1) % stages.length); });
+
+  if (isCalm) {
     return;
   }
 
-  function update(video) {
-    if (video.isOnScreen && !isPaused) {
-      var playing = video.play();
-      if (playing) { playing.catch(function () { video.controls = true; }); }
-    } else {
-      video.pause();
-    }
-  }
-
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      entry.target.isOnScreen = entry.isIntersecting;
-      update(entry.target);
-    });
-  }, { threshold: 0.35 });
-
-  videos.forEach(function (video) {
-    video.controls = false;
-    observer.observe(video);
-  });
-
+  video.controls = false;
+  video.loop = false;
   button.hidden = false;
   button.addEventListener('click', function () {
     isPaused = !isPaused;
     button.textContent = isPaused ? button.dataset.play : button.dataset.pause;
-    videos.forEach(update);
+    update();
   });
+
+  new IntersectionObserver(function (entries) {
+    isOnScreen = entries[entries.length - 1].isIntersecting;
+    update();
+  }, { threshold: 0.3 }).observe(video);
 })();
 </script>
 </body>

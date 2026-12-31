@@ -45,14 +45,16 @@ O `app-ads.txt` não muda por jogo: ele identifica a conta de editor do AdMob (`
 
 ## Skydebt em destaque
 
-O jogo em desenvolvimento fica na seção `#skydebt`, no alto das duas páginas: uma montagem (`img/skydebt.mp4`) e as etapas da evolução.
+O jogo em desenvolvimento fica na seção `#skydebt`, no alto das duas páginas: um player grande e uma linha do tempo com miniaturas. Tocar em uma miniatura troca o vídeo; sem toque, as etapas passam sozinhas.
 
 Para acrescentar uma etapa:
 
-1. Corte um trecho de uns 6 segundos, sem som, em 640 x 360:
-   `ffmpeg -ss INICIO -t 6 -i video.mp4 -an -vf scale=640:360 -r 30 -c:v libx264 -crf 28 -pix_fmt yuv420p -movflags +faststart img/skydebt-8.mp4`
-2. Salve um quadro como capa em `img/skydebt-8.jpg`.
-3. Copie o último `<li>` de `.steps` no `index.html` e no `en/index.html`. A classe `now` e o texto "Agora" ficam só na etapa mais recente.
+1. Corte um trecho de uns 6 segundos, sem som, em 1280 x 720:
+   `ffmpeg -ss INICIO -t 6 -i video.mp4 -an -vf scale=1280:720 -r 30 -c:v libx264 -crf 29 -pix_fmt yuv420p -movflags +faststart img/skydebt-8.mp4`
+2. Salve um quadro de 640 x 360 como capa em `img/skydebt-8.jpg`.
+3. Copie o último `<li>` de `.stages` no `index.html` e no `en/index.html`. O texto "Agora" e o `aria-current` ficam só na etapa mais recente, a mesma que está no `<video>`.
+
+Ao mudar o `style.css`, aumente o número em `style.css?v=2` nas duas páginas. Sem isso, quem já visitou o site vê a página nova com o estilo antigo.
 
 ## Contato
 

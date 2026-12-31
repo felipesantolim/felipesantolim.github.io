@@ -43,6 +43,17 @@ snootloot/privacy.html  política de privacidade do Snoot Loot
 
 O `app-ads.txt` não muda por jogo: ele identifica a conta de editor do AdMob (`pub-6029284213589341`). Basta que o site do desenvolvedor informado nas lojas seja `https://felipesantolim.github.io`.
 
+## Skydebt em destaque
+
+O jogo em desenvolvimento fica na seção `#skydebt`, no alto das duas páginas: uma montagem (`img/skydebt.mp4`) e as etapas da evolução.
+
+Para acrescentar uma etapa:
+
+1. Corte um trecho de uns 6 segundos, sem som, em 640 x 360:
+   `ffmpeg -ss INICIO -t 6 -i video.mp4 -an -vf scale=640:360 -r 30 -c:v libx264 -crf 28 -pix_fmt yuv420p -movflags +faststart img/skydebt-8.mp4`
+2. Salve um quadro como capa em `img/skydebt-8.jpg`.
+3. Copie o último `<li>` de `.steps` no `index.html` e no `en/index.html`. A classe `now` e o texto "Agora" ficam só na etapa mais recente.
+
 ## Contato
 
 [felipe.santolim@gmail.com](mailto:felipe.santolim@gmail.com)

@@ -26,7 +26,7 @@
 <header>
  <div class="wrap">
   <nav aria-label="Principal">
-   <div><a href="#jogos">Jogos</a><a href="#apps">Apps</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+   <div><a href="#skydebt">Skydebt</a><a href="#jogos">Jogos</a><a href="#apps">Apps</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
    <a class="lang" href="/en/" lang="en" hreflang="en">English</a>
   </nav>
   <div class="intro">
@@ -37,6 +37,66 @@
 </header>
 
 <main>
+<section id="skydebt"><div class="wrap">
+ <div class="lead">
+  <h2><img src="img/skydebt-logo.png" width="242" height="28" alt="Skydebt"></h2>
+  <div class="text">
+   <p class="status">Em desenvolvimento</p>
+   <p>Run and gun em pixel art. Rui, Malu e Zero-9 acordam presos à mesma dívida, e o único jeito de rasgar o contrato é subir a cidade a tiros.</p>
+   <ul class="facts"><li>3 personagens, com troca no meio do tiroteio</li><li>Tiro em qualquer direção e armas para conquistar</li><li>Primeiro no iOS, depois na Steam</li></ul>
+  </div>
+ </div>
+ <video class="reel" src="img/skydebt.mp4" poster="img/skydebt.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Trecho do Skydebt: tiroteio no esgoto, com líquido tóxico e subida pelo poço"></video>
+ <div class="evo">
+  <div><h3>A evolução até aqui</h3><p>Cada etapa com o jogo rodando naquele momento, da primeira versão jogável ao trecho de abertura completo.</p></div>
+  <button class="toggle" type="button" data-pause="Pausar vídeos" data-play="Rodar vídeos" hidden>Pausar vídeos</button>
+ </div>
+ <ol class="steps" tabindex="0" aria-label="Etapas do desenvolvimento do Skydebt">
+  <li>
+   <video src="img/skydebt-1.mp4" poster="img/skydebt-1.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Etapa 1: Movimento e armas"></video>
+   <span>Etapa 1</span>
+   <h4>Movimento e armas</h4>
+   <p>Correr, pular, esquivar e atirar para qualquer lado, ainda em alvos parados.</p>
+  </li>
+  <li>
+   <video src="img/skydebt-2.mp4" poster="img/skydebt-2.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Etapa 2: Combate"></video>
+   <span>Etapa 2</span>
+   <h4>Combate</h4>
+   <p>Inimigos em ondas, com explosões, luzes e corpos que reagem a cada acerto.</p>
+  </li>
+  <li>
+   <video src="img/skydebt-3.mp4" poster="img/skydebt-3.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Etapa 3: Interface"></video>
+   <span>Etapa 3</span>
+   <h4>Interface</h4>
+   <p>Vida, munição bala por bala, troca de armas e controles de toque.</p>
+  </li>
+  <li>
+   <video src="img/skydebt-4.mp4" poster="img/skydebt-4.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Etapa 4: História"></video>
+   <span>Etapa 4</span>
+   <h4>História</h4>
+   <p>Diálogos com retrato e voz. O Credor aparece e cobra a primeira parcela.</p>
+  </li>
+  <li>
+   <video src="img/skydebt-5.mp4" poster="img/skydebt-5.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Etapa 5: Esgoto vivo"></video>
+   <span>Etapa 5</span>
+   <h4>Esgoto vivo</h4>
+   <p>Líquidos, tutorial, pontos de salvamento e armas conquistadas no caminho.</p>
+  </li>
+  <li>
+   <video src="img/skydebt-6.mp4" poster="img/skydebt-6.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Etapa 6: Cenário refeito"></video>
+   <span>Etapa 6</span>
+   <h4>Cenário refeito</h4>
+   <p>Rua com fachadas e letreiros, parede de azulejo e água correndo nas canaletas.</p>
+  </li>
+  <li class="now">
+   <video src="img/skydebt-7.mp4" poster="img/skydebt-7.jpg" width="640" height="360" muted loop playsinline controls preload="none" aria-label="Etapa 7: Menu e polimento"></video>
+   <span>Agora</span>
+   <h4>Menu e polimento</h4>
+   <p>Menu inicial, abertura com o nome do jogo e subida pela parede refeita.</p>
+  </li>
+ </ol>
+</div></section>
+
 <ul class="select" id="jogos" aria-label="Jogos">
  <li><a href="#ridge-hop"><img src="img/ridgehop-icon.jpg" alt=""><span>Ridge Hop</span></a></li>
  <li><a href="#neon-brawl"><img src="img/neonbrawl-icon.jpg" alt=""><span>Neon Brawl</span></a></li>
@@ -178,5 +238,46 @@
  <span>Política de privacidade / Privacy policy:</span>
  <a href="ridgehop/privacy.html">Ridge Hop</a><a href="neonbrawl/privacy.html">Neon Brawl</a><a href="voidraiders/privacy.html">Void Raiders</a><a href="slicebreaker/privacy.html">Slice Breaker</a><a href="gladiatormatch/privacy.html">Gladiator Match</a><a href="grimgate/privacy.html">Grimgate</a><a href="snootloot/privacy.html">Snoot Loot</a>
 </div></footer>
+<script>
+// Vídeos do Skydebt: rodam sem som só enquanto aparecem na tela. Quem pediu menos movimento vê a capa e os controles.
+(function () {
+  var section = document.getElementById('skydebt');
+  var button = section.querySelector('.toggle');
+  var videos = Array.prototype.slice.call(section.querySelectorAll('video'));
+  var isPaused = false;
+
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return;
+  }
+
+  function update(video) {
+    if (video.isOnScreen && !isPaused) {
+      var playing = video.play();
+      if (playing) { playing.catch(function () { video.controls = true; }); }
+    } else {
+      video.pause();
+    }
+  }
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      entry.target.isOnScreen = entry.isIntersecting;
+      update(entry.target);
+    });
+  }, { threshold: 0.35 });
+
+  videos.forEach(function (video) {
+    video.controls = false;
+    observer.observe(video);
+  });
+
+  button.hidden = false;
+  button.addEventListener('click', function () {
+    isPaused = !isPaused;
+    button.textContent = isPaused ? button.dataset.play : button.dataset.pause;
+    videos.forEach(update);
+  });
+})();
+</script>
 </body>
 </html>

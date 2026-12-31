@@ -33,6 +33,27 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .select span{position:absolute;inset:auto 0 0;padding:12px 60px 14px 26px;background:var(--night);font:400 clamp(25px,2.4vw,34px)/1 "Jersey 10",monospace}
 .select a:focus-visible span{background:var(--gold);color:var(--night)}
 
+/* Skydebt: jogo em desenvolvimento, em destaque no alto da página */
+#skydebt{--ac:#ff4d5a;padding:clamp(40px,5vw,72px) var(--pad) clamp(40px,5vw,72px);background:#07070f;color:#eef0ff}
+#skydebt .lead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center}
+#skydebt h2 img{width:100%;height:auto;image-rendering:pixelated}
+#skydebt .status{color:var(--ac)}
+#skydebt video{display:block;width:100%;height:auto;background:#000}
+#skydebt .reel{margin-top:clamp(24px,3vw,40px)}
+#skydebt .evo{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:16px 32px;margin-top:clamp(32px,4vw,56px)}
+#skydebt .evo>div{display:grid;gap:10px}
+#skydebt .evo h3{font:400 clamp(36px,4vw,52px)/.9 "Jersey 10","Courier New",monospace}
+#skydebt .toggle{min-height:44px;padding:0 18px;background:none;border:2px solid currentColor;color:inherit;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer}
+#skydebt .toggle:hover{background:#eef0ff;color:#07070f}
+#skydebt .steps{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(250px,27vw,340px);gap:18px;margin:24px calc(var(--pad)*-1) 0;padding:0 var(--pad) 14px;list-style:none;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--pad);scrollbar-color:#5a5f8c transparent}
+#skydebt .steps li{display:grid;gap:6px;align-content:start;scroll-snap-align:start}
+#skydebt .steps span{display:flex;align-items:center;gap:8px;margin-top:10px;font-weight:700;font-size:15px;color:#a9afd6}
+#skydebt .steps span::before{content:"";width:10px;height:10px;background:#5a5f8c}
+#skydebt .steps .now span{color:var(--ac)}
+#skydebt .steps .now span::before{background:var(--ac)}
+#skydebt .steps h4{margin:0;font-size:20px;line-height:1.2}
+#skydebt .steps p{font-size:16px;line-height:1.45;color:#c9cdea}
+
 .game{padding:clamp(48px,7vw,104px) var(--pad);background:var(--bg);color:var(--fg)}
 .game .wrap{display:grid;gap:clamp(24px,4vw,56px)}
 .text{display:grid;gap:16px;align-content:center;justify-items:start}
@@ -77,6 +98,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
 footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
 
 @media(max-width:900px){
+ #skydebt .lead{grid-template-columns:minmax(0,1fr)}
  .select span{padding-inline:20px 46px;font-size:23px}
  .wide .wrap,.tall .wrap,.flip .wrap{grid-template-columns:minmax(0,1fr)}
  .flip .text{order:0}
@@ -84,6 +106,8 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
  .apps li{grid-template-columns:104px minmax(0,1fr)}
 }
 @media(max-width:700px){
+ #skydebt .reel{width:calc(100% + var(--pad)*2);max-width:none;margin-inline:calc(var(--pad)*-1)}
+ #skydebt .steps{grid-auto-columns:78%}
  .intro{grid-template-columns:minmax(0,1fr)}
  .select{display:grid;gap:0;margin:0}
  .select li+li{margin:-18px 0 0}

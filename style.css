@@ -25,8 +25,8 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .intro p{font-size:clamp(20px,2vw,26px);max-width:44ch}
 
 /* tela de seleção: um painel por jogo; o escolhido abre espaço entre os outros */
-.select{display:flex;flex:1;margin:0;padding:0;list-style:none;background:var(--night)}
-.select li{flex:1;transition:flex-grow .25s}
+.select{display:flex;flex:1;overflow-x:auto;scrollbar-width:none;margin:0;padding:0;list-style:none;background:var(--night)}
+.select li{flex:1;min-width:200px;transition:flex-grow .25s}
 .select li:hover,.select li:focus-within{flex-grow:1.5}
 .select li+li{margin-left:-46px}
 .select a{position:relative;display:block;height:100%;min-height:300px;overflow:hidden;clip-path:polygon(56px 0,100% 0,calc(100% - 56px) 100%,0 100%);text-decoration:none}
@@ -142,7 +142,6 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
  .wide .shots,.wide.flip .shots{margin-inline:0}
  .select li{flex:0 0 220px}
  .select li:hover,.select li:focus-within{flex-grow:0}
- .select{overflow-x:auto;scrollbar-width:none}
  .flip .text{order:0}
  .apps ul{grid-template-columns:minmax(0,1fr)}
 
@@ -158,7 +157,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
  nav div{column-gap:13px}
  nav a[href="#sobre"],nav a[href="#about"]{display:none}
  h1{font-size:30.8vw;white-space:normal}
- .select li{flex-basis:max(46vw,186px)}
+ .select li{min-width:0;flex-basis:max(46vw,186px)}
  .select li+li{margin-left:-30px}
  .select a{min-height:250px;clip-path:polygon(38px 0,100% 0,calc(100% - 38px) 100%,0 100%)}
  .select li:first-child a{clip-path:polygon(0 0,100% 0,calc(100% - 38px) 100%,0 100%)}

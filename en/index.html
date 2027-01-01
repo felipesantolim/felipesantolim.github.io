@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Figtree:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=2">
+<link rel="stylesheet" href="/style.css?v=3">
 </head>
 <body>
 <header>
@@ -34,6 +34,15 @@
    <p>iOS developer. I make iPhone apps and mobile games.</p>
   </div>
  </div>
+ <ul class="select" aria-label="Games">
+  <li><a href="#ridge-hop"><img src="/img/ridgehop-icon.jpg" alt=""><span>Ridge Hop</span></a></li>
+  <li><a href="#neon-brawl"><img src="/img/neonbrawl-icon.jpg" alt=""><span>Neon Brawl</span></a></li>
+  <li><a href="#void-raiders"><img src="/img/voidraiders-icon.jpg" alt=""><span>Void Raiders</span></a></li>
+  <li><a href="#gladiator-match"><img src="/img/gladiatormatch-icon.jpg" alt=""><span>Gladiator Match</span></a></li>
+  <li><a href="#grimgate"><img src="/img/grimgate-icon.jpg" alt=""><span>Grimgate</span></a></li>
+  <li><a href="#slice-breaker"><img src="/img/slicebreaker-icon.jpg" alt=""><span>Slice Breaker</span></a></li>
+  <li><a href="#snoot-loot"><img src="/img/snootloot-icon.jpg" alt=""><span>Snoot Loot</span></a></li>
+ </ul>
 </header>
 
 <main>
@@ -70,16 +79,7 @@
  </div>
 </div></section>
 
-<ul class="select" id="games" aria-label="Games">
- <li><a href="#ridge-hop"><img src="/img/ridgehop-icon.jpg" alt=""><span>Ridge Hop</span></a></li>
- <li><a href="#neon-brawl"><img src="/img/neonbrawl-icon.jpg" alt=""><span>Neon Brawl</span></a></li>
- <li><a href="#void-raiders"><img src="/img/voidraiders-icon.jpg" alt=""><span>Void Raiders</span></a></li>
- <li><a href="#slice-breaker"><img src="/img/slicebreaker-icon.jpg" alt=""><span>Slice Breaker</span></a></li>
- <li><a href="#gladiator-match"><img src="/img/gladiatormatch-icon.jpg" alt=""><span>Gladiator Match</span></a></li>
- <li><a href="#grimgate"><img src="/img/grimgate-icon.jpg" alt=""><span>Grimgate</span></a></li>
- <li><a href="#snoot-loot"><img src="/img/snootloot-icon.jpg" alt=""><span>Snoot Loot</span></a></li>
-</ul>
-
+<div id="games">
 <section class="game wide" id="ridge-hop"><div class="wrap">
  <div class="text">
   <h2>Ridge Hop</h2>
@@ -112,7 +112,7 @@
 
 <section class="game tall" id="void-raiders"><div class="wrap">
  <div class="text">
-  <h2>Void Raiders: Galaxy War</h2>
+  <h2>Void Raiders <small>Galaxy War</small></h2>
   <p>A space shooter with storms of bullets, multi-phase bosses and a hangar for upgrading your fleet.</p>
   <ul class="facts"><li>200 levels across 3 sectors</li><li>3 ships and 3 difficulty settings</li><li>Infinite and Boss Rush modes</li><li>iPhone and iPad, free</li></ul>
   <div class="links"><a class="btn" href="https://apps.apple.com/app/void-raiders-galaxy-war/id6850726651">View on the App Store</a><a href="/voidraiders/privacy.html">Privacy</a></div>
@@ -122,6 +122,34 @@
   <img src="/img/en-voidraiders-2.jpg" width="700" height="1521" loading="lazy" alt="Warlord Krax, a boss, arriving">
   <img src="/img/en-voidraiders-3.jpg" width="700" height="1521" loading="lazy" alt="Hangar with ship upgrades">
   <img src="/img/en-voidraiders-5.jpg" width="700" height="1521" loading="lazy" alt="Level map of a sector">
+ </div>
+</div></section>
+
+<section class="game tall flip" id="gladiator-match"><div class="wrap">
+ <div class="text">
+  <h2>Gladiator Match <small>Puzzle RPG</small></h2>
+  <p>A puzzle battle game. Link matching symbols to attack with a trio of champions: the longer the chain, the harder the hit.</p>
+  <ul class="facts"><li>180 levels across 6 worlds</li><li>18 boss fights</li><li>3 upgradable champions and an endless tower</li><li>iPhone and iPad, free</li></ul>
+  <div class="links"><a class="btn" href="https://apps.apple.com/app/gladiator-match-puzzle-rpg/id6853312387">View on the App Store</a><a href="/gladiatormatch/privacy.html">Privacy</a></div>
+ </div>
+ <div class="shots" tabindex="0" role="group" aria-label="Screens from Gladiator Match">
+  <img src="/img/en-gladiatormatch-1.jpg" width="700" height="1515" loading="lazy" alt="Gladiator Match title screen">
+  <img src="/img/en-gladiatormatch-2.jpg" width="700" height="1515" loading="lazy" alt="Three champions fighting above the puzzle board">
+  <img src="/img/en-gladiatormatch-3.jpg" width="700" height="1515" loading="lazy" alt="Boss fight with an exploding combo">
+  <img src="/img/en-gladiatormatch-4.jpg" width="700" height="1515" loading="lazy" alt="Champion upgrade screen">
+ </div>
+</div></section>
+
+<section class="game wide" id="grimgate"><div class="wrap">
+ <div class="text">
+  <h2>Grimgate <small>Tower Defense</small></h2>
+  <p>Tower defense in a fantasy kingdom. Build your towers, choose how each one evolves and hold back the waves of monsters.</p>
+  <ul class="facts"><li>40 levels across 4 worlds</li><li>8 towers, each with two final forms</li><li>Heroic and Infinite modes</li><li>iPhone and iPad, free</li></ul>
+  <div class="links"><a class="btn" href="https://apps.apple.com/app/grimgate-tower-defense/id6853288601">View on the App Store</a><a href="/grimgate/privacy.html">Privacy</a></div>
+ </div>
+ <div class="shots">
+  <img src="/img/grimgate-1.jpg" width="1400" height="646" loading="lazy" alt="Grimgate castle under a full moon">
+  <img src="/img/grimgate-2.jpg" width="1400" height="625" loading="lazy" alt="Match with towers along the road and monsters advancing">
  </div>
 </div></section>
 
@@ -141,37 +169,9 @@
  </div>
 </div></section>
 
-<section class="game tall" id="gladiator-match"><div class="wrap">
+<section class="game wide" id="snoot-loot"><div class="wrap">
  <div class="text">
-  <h2>Gladiator Match: Puzzle RPG</h2>
-  <p>A puzzle battle game. Link matching symbols to attack with a trio of champions: the longer the chain, the harder the hit.</p>
-  <ul class="facts"><li>180 levels across 6 worlds</li><li>18 boss fights</li><li>3 upgradable champions and an endless tower</li><li>iPhone and iPad, free</li></ul>
-  <div class="links"><a class="btn" href="https://apps.apple.com/app/gladiator-match-puzzle-rpg/id6853312387">View on the App Store</a><a href="/gladiatormatch/privacy.html">Privacy</a></div>
- </div>
- <div class="shots" tabindex="0" role="group" aria-label="Screens from Gladiator Match">
-  <img src="/img/en-gladiatormatch-1.jpg" width="700" height="1515" loading="lazy" alt="Gladiator Match title screen">
-  <img src="/img/en-gladiatormatch-2.jpg" width="700" height="1515" loading="lazy" alt="Three champions fighting above the puzzle board">
-  <img src="/img/en-gladiatormatch-3.jpg" width="700" height="1515" loading="lazy" alt="Boss fight with an exploding combo">
-  <img src="/img/en-gladiatormatch-4.jpg" width="700" height="1515" loading="lazy" alt="Champion upgrade screen">
- </div>
-</div></section>
-
-<section class="game wide flip" id="grimgate" style="--n:1"><div class="wrap">
- <div class="text">
-  <h2>Grimgate: Tower Defense</h2>
-  <p>Tower defense in a fantasy kingdom. Build your towers, choose how each one evolves and hold back the waves of monsters.</p>
-  <ul class="facts"><li>40 levels across 4 worlds</li><li>8 towers, each with two final forms</li><li>Heroic and Infinite modes</li><li>iPhone and iPad, free</li></ul>
-  <div class="links"><a class="btn" href="https://apps.apple.com/app/grimgate-tower-defense/id6853288601">View on the App Store</a><a href="/grimgate/privacy.html">Privacy</a></div>
- </div>
- <div class="shots">
-  <img src="/img/grimgate-1.jpg" width="1400" height="646" loading="lazy" alt="Grimgate castle under a full moon">
-  <img src="/img/grimgate-2.jpg" width="1400" height="625" loading="lazy" alt="Match with towers along the road and monsters advancing">
- </div>
-</div></section>
-
-<section class="game wide" id="snoot-loot" style="--n:1"><div class="wrap">
- <div class="text">
-  <h2>Snoot Loot: Sort Puzzle</h2>
+  <h2>Snoot Loot <small>Sort Puzzle</small></h2>
   <p class="status">Coming soon to the App Store</p>
   <p>A sorting puzzle with wacky heroes. Tap the loot they crave, match three of a kind and fire the treasure into the chest.</p>
   <ul class="facts"><li>200 levels across 10 worlds</li><li>10 heroes to unlock</li><li>No timer and no lives</li></ul>
@@ -181,6 +181,8 @@
   <img src="/img/snootloot-1.jpg" width="1400" height="788" loading="lazy" alt="Snoot Loot logo above six of its heroes">
  </div>
 </div></section>
+
+</div>
 
 <section class="apps" id="apps"><div class="wrap">
  <h2>iPhone apps</h2>

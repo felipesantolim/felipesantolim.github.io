@@ -37,8 +37,11 @@ snootloot/privacy.html  política de privacidade do Snoot Loot
 
 1. Crie uma pasta com o nome do jogo em minúsculas, sem espaços (ex.: `meujogo/`).
 2. Copie uma `privacy.html` existente para a pasta e ajuste nome, data de vigência, dados salvos, anúncios, compras e serviços usados (PT e EN).
-3. Adicione o jogo no `index.html` e no `en/index.html`: um painel na lista `.select` (no topo), uma seção `.game` com as telas em `img/` e o link da política no rodapé. Jogos já lançados vêm antes dos "em breve".
-   No `style.css`, dê ao jogo suas cores e, em `--prev`, a cor de fundo da seção anterior: é ela que se desfaz em pixels no começo da seção. Ajuste também o `--prev` da seção seguinte.
+3. No `index.html` e no `en/index.html`: um ícone na lista `.tiles` da primeira tela, um painel `.game` em `.games` e o link da política no rodapé. A primeira tela copia o texto e as telas do painel.
+   - Telas deitadas: classe `wide` (painel inteiro), com `data-art` (qual tela vai para o fundo, a partir de 0), `data-pos` (enquadramento) e `data-zoom` (altura e deslocamento da arte).
+   - Telas em pé: classe `half tall` (meio painel).
+   - No `style.css`, as cores do jogo: `--tone` (fundo da primeira tela), `--bg`, `--fg`, `--ac` e `--on`.
+   - Jogos já lançados vêm antes dos "em breve".
 4. Use o endereço `https://felipesantolim.github.io/<pasta>/privacy.html` na App Store Connect, no Google Play Console e no AdMob (Privacidade e mensagens).
 5. Atualize a tabela deste README.
 
@@ -46,7 +49,7 @@ O `app-ads.txt` não muda por jogo: ele identifica a conta de editor do AdMob (`
 
 ## Skydebt em destaque
 
-O jogo em desenvolvimento fica na seção `#skydebt`, no alto das duas páginas: um player grande e uma linha do tempo com miniaturas. Tocar em uma miniatura troca o vídeo; sem toque, as etapas passam sozinhas.
+O jogo em desenvolvimento abre a primeira tela e tem a seção `#skydebt` logo abaixo: um player grande e uma linha do tempo com miniaturas. Tocar em uma miniatura troca o vídeo; sem toque, as etapas passam sozinhas.
 
 Para acrescentar uma etapa:
 
@@ -55,7 +58,7 @@ Para acrescentar uma etapa:
 2. Salve um quadro de 640 x 360 como capa em `img/skydebt-8.jpg`.
 3. Copie o último `<li>` de `.stages` no `index.html` e no `en/index.html`. O texto "Agora" e o `aria-current` ficam só na etapa mais recente, a mesma que está no `<video>`.
 
-Ao mudar o `style.css`, aumente o número em `style.css?v=3` nas duas páginas. Sem isso, quem já visitou o site vê a página nova com o estilo antigo.
+Ao mudar o `style.css`, aumente o número em `style.css?v=4` nas duas páginas. Sem isso, quem já visitou o site vê a página nova com o estilo antigo.
 
 ## Contato
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Felipe Santolim: games and apps</title>
 <meta name="description" content="Portfolio of Felipe Santolim, iOS developer: iPhone apps and mobile games.">
-<meta name="theme-color" content="#1a2bc4">
+<meta name="theme-color" content="#0a0d24">
 <link rel="canonical" href="https://felipesantolim.github.io/en/">
 <link rel="alternate" hreflang="pt-BR" href="https://felipesantolim.github.io/">
 <link rel="alternate" hreflang="en" href="https://felipesantolim.github.io/en/">
@@ -19,44 +19,44 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Figtree:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/style.css?v=4">
 </head>
 <body>
-<header>
- <div class="wrap">
+<header class="top"><div class="wrap">
+  <div><h1>Felipe Santolim</h1><p>iOS developer. I make iPhone apps and mobile games.</p></div>
   <nav aria-label="Main">
-   <div><a href="#skydebt">Skydebt</a><a href="#games">Games</a><a href="#apps">Apps</a><a href="#about">About</a><a href="#contact">Contact</a></div>
-   <a class="lang" href="/" lang="pt-BR" hreflang="pt-BR">Português</a>
-  </nav>
-  <div class="intro">
-   <h1>Felipe Santolim</h1>
-   <p>iOS developer. I make iPhone apps and mobile games.</p>
-  </div>
- </div>
- <ul class="select" aria-label="Games">
-  <li><a href="#ridge-hop"><img src="/img/ridgehop-icon.jpg" alt=""><span>Ridge Hop</span></a></li>
-  <li><a href="#neon-brawl"><img src="/img/neonbrawl-icon.jpg" alt=""><span>Neon Brawl</span></a></li>
-  <li><a href="#void-raiders"><img src="/img/voidraiders-icon.jpg" alt=""><span>Void Raiders</span></a></li>
-  <li><a href="#gladiator-match"><img src="/img/gladiatormatch-icon.jpg" alt=""><span>Gladiator Match</span></a></li>
-  <li><a href="#grimgate"><img src="/img/grimgate-icon.jpg" alt=""><span>Grimgate</span></a></li>
-  <li><a href="#slice-breaker"><img src="/img/slicebreaker-icon.jpg" alt=""><span>Slice Breaker</span></a></li>
-  <li><a href="#snoot-loot"><img src="/img/snootloot-icon.jpg" alt=""><span>Snoot Loot</span></a></li>
- </ul>
-</header>
+    <a href="#skydebt">Skydebt</a><a href="#games">Games</a><a href="#apps">Apps</a><a href="#about">About</a><a href="#contact">Contact</a><a class="lang" href="/" lang="pt-BR" hreflang="pt-BR">Português</a>
+   </nav>
+</div></header>
 
 <main>
-<section id="skydebt"><div class="wrap">
- <div class="lead">
-  <h2><img src="/img/skydebt-logo.png" width="242" height="28" alt="Skydebt"></h2>
-  <div class="text">
+<section class="home" aria-label="Games">
+ <div class="art"><video src="/img/skydebt-2.mp4" poster="/img/skydebt-2.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+ <div class="wrap">
+  <div class="info" aria-live="polite">
+   <p class="title"><img src="/img/skydebt-logo.png" width="242" height="28" alt="Skydebt"></p>
    <p class="status">In development</p>
    <p>A pixel-art run and gun. Rui, Malu and Zero-9 wake up tied to the same debt, and the only way to tear up the contract is to shoot their way up the city.</p>
    <ul class="facts"><li>3 characters, swapped mid-firefight</li><li>Shoot in any direction and earn new weapons</li><li>iOS first, Steam later</li></ul>
+   <div class="links"><a class="btn" href="#skydebt">See how it has evolved</a></div>
   </div>
+  <ul class="tiles">
+   <li><a href="#skydebt" aria-current="true"><img src="/img/skydebt-3.jpg" alt=""><span>Skydebt</span></a></li>
+   <li><a href="#ridge-hop"><img src="/img/ridgehop-icon.jpg" alt=""><span>Ridge Hop</span></a></li>
+   <li><a href="#neon-brawl"><img src="/img/neonbrawl-icon.jpg" alt=""><span>Neon Brawl</span></a></li>
+   <li><a href="#void-raiders"><img src="/img/voidraiders-icon.jpg" alt=""><span>Void Raiders</span></a></li>
+   <li><a href="#gladiator-match"><img src="/img/gladiatormatch-icon.jpg" alt=""><span>Gladiator Match</span></a></li>
+   <li><a href="#grimgate"><img src="/img/grimgate-icon.jpg" alt=""><span>Grimgate</span></a></li>
+   <li><a href="#slice-breaker"><img src="/img/slicebreaker-icon.jpg" alt=""><span>Slice Breaker</span></a></li>
+   <li><a href="#snoot-loot"><img src="/img/snootloot-icon.jpg" alt=""><span>Snoot Loot</span></a></li>
+  </ul>
  </div>
+</section>
+
+<section class="block" id="skydebt"><div class="wrap">
  <div class="evo">
-  <h3>How it has evolved</h3>
+  <h2>Skydebt: how it has evolved</h2>
   <p>Pick a stage to see the game as it was at that point. Game text is in Portuguese for now.</p>
  </div>
  <div class="theater">
@@ -79,10 +79,12 @@
  </div>
 </div></section>
 
-<div id="games">
-<section class="game wide" id="ridge-hop"><div class="wrap">
+<section class="block" id="games"><div class="wrap">
+ <h2>Games</h2>
+ <div class="games">
+<article class="game wide" data-art="3" data-pos="42% 50%" id="ridge-hop" data-zoom="142% -18%"><div class="wrap">
  <div class="text">
-  <h2>Ridge Hop</h2>
+  <h3>Ridge Hop</h3>
   <p>A pixel-art platformer. Jump, dash and collect fruit to unlock new characters, with a boss at the end of each world.</p>
   <ul class="facts"><li>40 levels across 4 worlds</li><li>24 achievements and time medals</li><li>iPhone and iPad, free</li></ul>
   <div class="links"><a class="btn" href="https://apps.apple.com/app/ridge-hop/id6850240800">View on the App Store</a><a href="/ridgehop/privacy.html">Privacy</a></div>
@@ -93,11 +95,41 @@
   <img src="/img/en-ridgehop-4.jpg" width="1400" height="644" loading="lazy" alt="Boss fight in front of a castle">
   <img src="/img/en-ridgehop-6.jpg" width="1400" height="644" loading="lazy" alt="Sunset level with balloons">
  </div>
-</div></section>
+</div></article>
 
-<section class="game wide flip" id="neon-brawl"><div class="wrap">
+<article class="game half tall" id="void-raiders"><div class="wrap">
  <div class="text">
-  <h2>Neon Brawl</h2>
+  <h3>Void Raiders <small>Galaxy War</small></h3>
+  <p>A space shooter with storms of bullets, multi-phase bosses and a hangar for upgrading your fleet.</p>
+  <ul class="facts"><li>200 levels across 3 sectors</li><li>3 ships and 3 difficulty settings</li><li>Infinite and Boss Rush modes</li><li>iPhone and iPad, free</li></ul>
+  <div class="links"><a class="btn" href="https://apps.apple.com/app/void-raiders-galaxy-war/id6850726651">View on the App Store</a><a href="/voidraiders/privacy.html">Privacy</a></div>
+ </div>
+ <div class="shots" role="group" aria-label="Screens from Void Raiders">
+  <img src="/img/en-voidraiders-1.jpg" width="700" height="1521" loading="lazy" alt="Ship firing at enemies">
+  <img src="/img/en-voidraiders-2.jpg" width="700" height="1521" loading="lazy" alt="Warlord Krax, a boss, arriving">
+  <img src="/img/en-voidraiders-3.jpg" width="700" height="1521" loading="lazy" alt="Hangar with ship upgrades">
+  <img src="/img/en-voidraiders-5.jpg" width="700" height="1521" loading="lazy" alt="Level map of a sector">
+ </div>
+</div></article>
+
+<article class="game half tall" id="gladiator-match"><div class="wrap">
+ <div class="text">
+  <h3>Gladiator Match <small>Puzzle RPG</small></h3>
+  <p>A puzzle battle game. Link matching symbols to attack with a trio of champions: the longer the chain, the harder the hit.</p>
+  <ul class="facts"><li>180 levels across 6 worlds</li><li>18 boss fights</li><li>3 upgradable champions and an endless tower</li><li>iPhone and iPad, free</li></ul>
+  <div class="links"><a class="btn" href="https://apps.apple.com/app/gladiator-match-puzzle-rpg/id6853312387">View on the App Store</a><a href="/gladiatormatch/privacy.html">Privacy</a></div>
+ </div>
+ <div class="shots" role="group" aria-label="Screens from Gladiator Match">
+  <img src="/img/en-gladiatormatch-1.jpg" width="700" height="1515" loading="lazy" alt="Gladiator Match title screen">
+  <img src="/img/en-gladiatormatch-2.jpg" width="700" height="1515" loading="lazy" alt="Three champions fighting above the puzzle board">
+  <img src="/img/en-gladiatormatch-3.jpg" width="700" height="1515" loading="lazy" alt="Boss fight with an exploding combo">
+  <img src="/img/en-gladiatormatch-4.jpg" width="700" height="1515" loading="lazy" alt="Champion upgrade screen">
+ </div>
+</div></article>
+
+<article class="game wide flip" data-art="1" data-pos="40% 50%" id="neon-brawl" data-zoom="124% -19%"><div class="wrap">
+ <div class="text">
+  <h3>Neon Brawl</h3>
   <p>A pixel-art beat 'em up in the spirit of the arcades. Punches, combos and flying kicks through the streets of a neon city.</p>
   <ul class="facts"><li>40 stages across 4 acts</li><li>Survival mode and trophies</li><li>iPhone and iPad, free</li></ul>
   <div class="links"><a class="btn" href="https://apps.apple.com/app/neon-brawl/id6850239564">View on the App Store</a><a href="/neonbrawl/privacy.html">Privacy</a></div>
@@ -108,41 +140,11 @@
   <img src="/img/neonbrawl-3.jpg" width="1400" height="644" loading="lazy" alt="Boss fight against Bulldozer">
   <img src="/img/neonbrawl-4.jpg" width="1400" height="644" loading="lazy" alt="Rooftop boss fight against the Neon Emperor">
  </div>
-</div></section>
+</div></article>
 
-<section class="game tall" id="void-raiders"><div class="wrap">
+<article class="game wide" data-art="0" data-pos="100% 50%" id="grimgate" data-zoom="106% 0%"><div class="wrap">
  <div class="text">
-  <h2>Void Raiders <small>Galaxy War</small></h2>
-  <p>A space shooter with storms of bullets, multi-phase bosses and a hangar for upgrading your fleet.</p>
-  <ul class="facts"><li>200 levels across 3 sectors</li><li>3 ships and 3 difficulty settings</li><li>Infinite and Boss Rush modes</li><li>iPhone and iPad, free</li></ul>
-  <div class="links"><a class="btn" href="https://apps.apple.com/app/void-raiders-galaxy-war/id6850726651">View on the App Store</a><a href="/voidraiders/privacy.html">Privacy</a></div>
- </div>
- <div class="shots" tabindex="0" role="group" aria-label="Screens from Void Raiders">
-  <img src="/img/en-voidraiders-1.jpg" width="700" height="1521" loading="lazy" alt="Ship firing at enemies">
-  <img src="/img/en-voidraiders-2.jpg" width="700" height="1521" loading="lazy" alt="Warlord Krax, a boss, arriving">
-  <img src="/img/en-voidraiders-3.jpg" width="700" height="1521" loading="lazy" alt="Hangar with ship upgrades">
-  <img src="/img/en-voidraiders-5.jpg" width="700" height="1521" loading="lazy" alt="Level map of a sector">
- </div>
-</div></section>
-
-<section class="game tall flip" id="gladiator-match"><div class="wrap">
- <div class="text">
-  <h2>Gladiator Match <small>Puzzle RPG</small></h2>
-  <p>A puzzle battle game. Link matching symbols to attack with a trio of champions: the longer the chain, the harder the hit.</p>
-  <ul class="facts"><li>180 levels across 6 worlds</li><li>18 boss fights</li><li>3 upgradable champions and an endless tower</li><li>iPhone and iPad, free</li></ul>
-  <div class="links"><a class="btn" href="https://apps.apple.com/app/gladiator-match-puzzle-rpg/id6853312387">View on the App Store</a><a href="/gladiatormatch/privacy.html">Privacy</a></div>
- </div>
- <div class="shots" tabindex="0" role="group" aria-label="Screens from Gladiator Match">
-  <img src="/img/en-gladiatormatch-1.jpg" width="700" height="1515" loading="lazy" alt="Gladiator Match title screen">
-  <img src="/img/en-gladiatormatch-2.jpg" width="700" height="1515" loading="lazy" alt="Three champions fighting above the puzzle board">
-  <img src="/img/en-gladiatormatch-3.jpg" width="700" height="1515" loading="lazy" alt="Boss fight with an exploding combo">
-  <img src="/img/en-gladiatormatch-4.jpg" width="700" height="1515" loading="lazy" alt="Champion upgrade screen">
- </div>
-</div></section>
-
-<section class="game wide" id="grimgate"><div class="wrap">
- <div class="text">
-  <h2>Grimgate <small>Tower Defense</small></h2>
+  <h3>Grimgate <small>Tower Defense</small></h3>
   <p>Tower defense in a fantasy kingdom. Build your towers, choose how each one evolves and hold back the waves of monsters.</p>
   <ul class="facts"><li>40 levels across 4 worlds</li><li>8 towers, each with two final forms</li><li>Heroic and Infinite modes</li><li>iPhone and iPad, free</li></ul>
   <div class="links"><a class="btn" href="https://apps.apple.com/app/grimgate-tower-defense/id6853288601">View on the App Store</a><a href="/grimgate/privacy.html">Privacy</a></div>
@@ -151,27 +153,27 @@
   <img src="/img/grimgate-1.jpg" width="1400" height="646" loading="lazy" alt="Grimgate castle under a full moon">
   <img src="/img/grimgate-2.jpg" width="1400" height="625" loading="lazy" alt="Match with towers along the road and monsters advancing">
  </div>
-</div></section>
+</div></article>
 
-<section class="game tall flip" id="slice-breaker"><div class="wrap">
+<article class="game half tall" id="slice-breaker"><div class="wrap">
  <div class="text">
-  <h2>Slice Breaker</h2>
+  <h3>Slice Breaker</h3>
   <p class="status">Coming soon to the App Store</p>
   <p>A one-tap arcade game. Stick a blade in each edge of a slice, knock the piece out and hit the core of the target.</p>
   <ul class="facts"><li>240 levels across 6 worlds</li><li>24 bosses</li><li>Daily challenge, Infinite and Boss Rush modes</li></ul>
   <div class="links"><a href="/slicebreaker/privacy.html">Privacy</a></div>
  </div>
- <div class="shots" tabindex="0" role="group" aria-label="Screens from Slice Breaker">
+ <div class="shots" role="group" aria-label="Screens from Slice Breaker">
   <img src="/img/en-slicebreaker-1.jpg" width="700" height="1521" loading="lazy" alt="Lime being cut into slices">
   <img src="/img/en-slicebreaker-2.jpg" width="700" height="1521" loading="lazy" alt="Purple polka-dot target with its core exposed">
   <img src="/img/en-slicebreaker-3.jpg" width="700" height="1521" loading="lazy" alt="Orange king boss">
   <img src="/img/en-slicebreaker-4.jpg" width="700" height="1521" loading="lazy" alt="Target protected by shields">
  </div>
-</div></section>
+</div></article>
 
-<section class="game wide" id="snoot-loot"><div class="wrap">
+<article class="game half" data-art="0" data-pos="50% 50%" id="snoot-loot" data-zoom="90% 10%"><div class="wrap">
  <div class="text">
-  <h2>Snoot Loot <small>Sort Puzzle</small></h2>
+  <h3>Snoot Loot <small>Sort Puzzle</small></h3>
   <p class="status">Coming soon to the App Store</p>
   <p>A sorting puzzle with wacky heroes. Tap the loot they crave, match three of a kind and fire the treasure into the chest.</p>
   <ul class="facts"><li>200 levels across 10 worlds</li><li>10 heroes to unlock</li><li>No timer and no lives</li></ul>
@@ -180,11 +182,11 @@
  <div class="shots">
   <img src="/img/snootloot-1.jpg" width="1400" height="788" loading="lazy" alt="Snoot Loot logo above six of its heroes">
  </div>
+</div></article>
+ </div>
 </div></section>
 
-</div>
-
-<section class="apps" id="apps"><div class="wrap">
+<section class="block apps" id="apps"><div class="wrap">
  <h2>iPhone apps</h2>
  <ul>
   <li><img src="/img/fipe-icon.webp" alt=""><div><h3>Tabela Fipe: Veículos Brasil</h3><p>Look up Brazilian reference prices for cars, motorcycles and trucks by make, model and year. Rated 4.7 on the Brazilian App Store.</p><a href="https://apps.apple.com/app/id1374656563">View on the App Store</a></div></li>
@@ -193,7 +195,7 @@
  </ul>
 </div></section>
 
-<section class="about"><div class="wrap">
+<section class="block about"><div class="wrap">
  <div id="about">
   <h2>About</h2>
   <p>I’m an iOS developer. Alongside my work on native apps, I take my own projects from idea to App Store release: apps in Swift and games in Unity.</p>
@@ -212,6 +214,73 @@
  <a href="/ridgehop/privacy.html">Ridge Hop</a><a href="/neonbrawl/privacy.html">Neon Brawl</a><a href="/voidraiders/privacy.html">Void Raiders</a><a href="/slicebreaker/privacy.html">Slice Breaker</a><a href="/gladiatormatch/privacy.html">Gladiator Match</a><a href="/grimgate/privacy.html">Grimgate</a><a href="/snootloot/privacy.html">Snoot Loot</a>
 </div></footer>
 <script>
+// Tela inicial: escolher um ícone mostra o jogo no fundo, com o texto e as telas do painel dele mais abaixo.
+(function () {
+  var home = document.querySelector('.home');
+  var art = home.querySelector('.art');
+  var info = home.querySelector('.info');
+  var tiles = Array.prototype.slice.call(home.querySelectorAll('.tiles a'));
+  var video = art.querySelector('video');
+  var firstInfo = info.innerHTML;
+  var isCalm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function play() {
+    var playing = isCalm ? null : video.play();
+    if (playing) { playing.catch(function () {}); }
+  }
+
+  function show(tile) {
+    var game = document.getElementById(tile.hash.slice(1));
+    tiles.forEach(function (other) { other.removeAttribute('aria-current'); });
+    tile.setAttribute('aria-current', 'true');
+    tile.parentNode.parentNode.scrollTo({ left: tile.parentNode.offsetLeft - 120, behavior: isCalm ? 'auto' : 'smooth' });
+    video.pause();
+    art.textContent = '';
+    art.className = 'art';
+
+    if (!game.classList.contains('game')) {
+      home.style.removeProperty('--tone');
+      info.innerHTML = firstInfo;
+      art.appendChild(video);
+      play();
+      return;
+    }
+
+    home.style.setProperty('--tone', getComputedStyle(game).getPropertyValue('--tone'));
+    info.innerHTML = game.querySelector('.text').innerHTML.replace('<h3>', '<p class="title">').replace('</h3>', '</p>');
+    var shots = Array.prototype.slice.call(game.querySelectorAll('.shots img'));
+    var isTall = game.classList.contains('tall');
+    if (isTall) { art.classList.add('phones'); }
+    (isTall ? shots.slice(0, 3) : [shots[game.dataset.art]]).forEach(function (shot) {
+      var image = new Image();
+      image.src = shot.src;
+      image.alt = '';
+      if (!isTall) {
+        // data-zoom: altura da arte e quanto ela sobe (esconde o placar do jogo) ou desce (deixa o logo abaixo do menu).
+        var zoom = game.dataset.zoom.split(' ');
+        image.style.objectPosition = game.dataset.pos;
+        image.style.height = zoom[0];
+        if (parseFloat(zoom[1]) > 0) { image.className = 'low'; }
+        image.style.transform = 'translateY(' + parseFloat(zoom[1]) / parseFloat(zoom[0]) * 100 + '%)';
+      }
+      art.appendChild(image);
+    });
+  }
+
+  tiles.forEach(function (tile) {
+    tile.addEventListener('click', function (event) {
+      event.preventDefault();
+      show(tile);
+    });
+  });
+
+  if (!isCalm && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      if (entries[entries.length - 1].isIntersecting && video.parentNode) { play(); } else { video.pause(); }
+    }).observe(home);
+  }
+})();
+
 // Skydebt: um player só. As miniaturas trocam o vídeo; sem escolha, as etapas passam sozinhas, uma depois da outra.
 (function () {
   var section = document.getElementById('skydebt');

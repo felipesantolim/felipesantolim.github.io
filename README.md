@@ -37,7 +37,8 @@ snootloot/privacy.html  política de privacidade do Snoot Loot
 
 1. Crie uma pasta com o nome do jogo em minúsculas, sem espaços (ex.: `meujogo/`).
 2. Copie uma `privacy.html` existente para a pasta e ajuste nome, data de vigência, dados salvos, anúncios, compras e serviços usados (PT e EN).
-3. Adicione o jogo no `index.html`: um painel na lista `.select`, uma seção `.game` com as telas em `img/` e o link da política no rodapé.
+3. Adicione o jogo no `index.html` e no `en/index.html`: um painel na lista `.select` (no topo), uma seção `.game` com as telas em `img/` e o link da política no rodapé. Jogos já lançados vêm antes dos "em breve".
+   No `style.css`, dê ao jogo suas cores e, em `--prev`, a cor de fundo da seção anterior: é ela que se desfaz em pixels no começo da seção. Ajuste também o `--prev` da seção seguinte.
 4. Use o endereço `https://felipesantolim.github.io/<pasta>/privacy.html` na App Store Connect, no Google Play Console e no AdMob (Privacidade e mensagens).
 5. Atualize a tabela deste README.
 
@@ -54,7 +55,7 @@ Para acrescentar uma etapa:
 2. Salve um quadro de 640 x 360 como capa em `img/skydebt-8.jpg`.
 3. Copie o último `<li>` de `.stages` no `index.html` e no `en/index.html`. O texto "Agora" e o `aria-current` ficam só na etapa mais recente, a mesma que está no `<video>`.
 
-Ao mudar o `style.css`, aumente o número em `style.css?v=2` nas duas páginas. Sem isso, quem já visitou o site vê a página nova com o estilo antigo.
+Ao mudar o `style.css`, aumente o número em `style.css?v=3` nas duas páginas. Sem isso, quem já visitou o site vê a página nova com o estilo antigo.
 
 ## Contato
 
